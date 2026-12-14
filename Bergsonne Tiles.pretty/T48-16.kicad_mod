@@ -41,7 +41,7 @@
 			)
 		)
 	)
-	(property "Description" ""
+	(property "Description" "T48-16 tile carrier land. The antenna keep-out below the tile (14.5 x 7.65 mm) is drawn on User.Comments only and is not enforced: keep copper out of it where the board allows."
 		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")
@@ -278,26 +278,6 @@
 		(uuid "aaf6c11c-dbf3-480f-b559-cd2c3b3c770e")
 	)
 	(fp_line
-		(start -7.25 3.5)
-		(end -7.25 11.15)
-		(stroke
-			(width 0.05)
-			(type default)
-		)
-		(layer "F.CrtYd")
-		(uuid "ebb0e6f1-222c-4725-88d4-81689f576acc")
-	)
-	(fp_line
-		(start -7.25 11.15)
-		(end 7.25 11.15)
-		(stroke
-			(width 0.05)
-			(type default)
-		)
-		(layer "F.CrtYd")
-		(uuid "a99230a2-3c68-4215-a072-6c4ea0ad40a6")
-	)
-	(fp_line
 		(start -2.7 -1.8)
 		(end -2.3 -1.8)
 		(stroke
@@ -305,7 +285,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "f50b9cb1-8fe7-46a8-ae66-f82ca8cb23ef")
+		(uuid "5d8bbda2-83d1-474a-9361-6ba89b6cf9ee")
 	)
 	(fp_line
 		(start -2.7 -1.4)
@@ -315,7 +295,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "39987d8b-8bca-47e5-a0e2-dfd3a8757362")
+		(uuid "02e9f09a-7e31-4a9e-918f-591e2dcf9213")
 	)
 	(fp_line
 		(start -2.3 -1.8)
@@ -325,7 +305,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "8d4780e3-95fe-4fe6-904f-ef119cc6520c")
+		(uuid "ffecbada-9086-4a85-89d1-071b2486f019")
 	)
 	(fp_line
 		(start -2.3 -1.4)
@@ -335,27 +315,17 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "d5c18781-748f-4f0d-b936-b534464cccb2")
+		(uuid "1a449ecd-44ac-45a0-bd81-b62c82313933")
 	)
 	(fp_line
-		(start -2.3 3.5)
-		(end -7.25 3.5)
+		(start -2.3 6.2)
+		(end -2.3 -1.4)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "f255b50b-1595-4fe5-a994-fe3060201b07")
-	)
-	(fp_line
-		(start -2.3 3.5)
-		(end -2.3 -1.4)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "3d9d8074-53a4-4d40-9c84-f7a0285ce263")
+		(uuid "02d85ed1-c62d-4a3a-b233-8884c4f4d4f6")
 	)
 	(fp_line
 		(start -1.95 -2.2)
@@ -365,7 +335,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "05971424-af0f-4c15-988f-b7a7d9cb42c5")
+		(uuid "dc7a896d-d4fc-4926-805e-3c0ceb501541")
 	)
 	(fp_line
 		(start 2.3 -2.2)
@@ -375,37 +345,38 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "e7046b21-91cf-446d-8187-a60d09ec068a")
+		(uuid "c0d6a796-d1ca-4d43-bdf7-7ed87784dbb9")
 	)
 	(fp_line
 		(start 2.3 -2.2)
-		(end 2.3 3.5)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "b87363a6-5ad2-4956-a5bb-ff51c64008b4")
-	)
-	(fp_line
-		(start 7.25 3.5)
-		(end 2.3 3.5)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "af3e180a-740c-42fa-bf45-a0df135e3b15")
-	)
-	(fp_line
-		(start 7.25 11.15)
-		(end 7.25 3.5)
+		(end 2.3 6.2)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "13f5628b-d8cb-42fb-b189-d2bd2283cc7a")
+		(uuid "c8afd56a-f09c-4ab5-a4d8-486f810e9361")
+	)
+	(fp_line
+		(start 2.3 6.2)
+		(end -2.3 6.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "261fb05e-146a-4185-a126-eae06cd60d14")
+	)
+	(fp_rect
+		(start -7.25 3.5)
+		(end 7.25 11.15)
+		(stroke
+			(width 0.1)
+			(type dash)
+		)
+		(fill no)
+		(layer "Cmts.User")
+		(uuid "b3df77b1-5ddf-4ebb-8cf0-656a88e14873")
 	)
 	(fp_line
 		(start -2 -1.8)
@@ -501,6 +472,19 @@
 		(unlocked yes)
 		(layer "Cmts.User")
 		(uuid "12a7eea0-d0cb-4f79-9b88-d1f037eaf278")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.125)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "(optional)"
+		(at -0.25 9.25 0)
+		(unlocked yes)
+		(layer "Cmts.User")
+		(uuid "5a9e8efc-203d-4185-b7ee-75f3c6f2fb76")
 		(effects
 			(font
 				(size 0.5 0.5)
@@ -632,42 +616,6 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(thermal_bridge_angle 45)
 		(uuid "5cf5cc7c-dca1-4f79-8549-565af5c223c3")
-	)
-	(zone
-		(layers "F.Cu" "B.Cu" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
-			"In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu"
-			"In15.Cu" "In16.Cu" "In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu"
-			"In22.Cu" "In23.Cu" "In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu"
-			"In29.Cu" "In30.Cu"
-		)
-		(uuid "8c73e81b-df59-466b-9bed-92f99768294f")
-		(name "Antenna_Keepout")
-		(hatch full 0.5)
-		(connect_pads
-			(clearance 0)
-		)
-		(min_thickness 0.25)
-		(keepout
-			(tracks not_allowed)
-			(vias not_allowed)
-			(pads not_allowed)
-			(copperpour not_allowed)
-			(footprints allowed)
-		)
-		(placement
-			(enabled no)
-			(sheetname "")
-		)
-		(fill
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 0)
-		)
-		(polygon
-			(pts
-				(xy -7.25 3.5) (xy 7.25 3.5) (xy 7.25 11.15) (xy -7.25 11.15)
-			)
-		)
 	)
 	(embedded_fonts no)
 )
